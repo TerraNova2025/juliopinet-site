@@ -1,4 +1,5 @@
 import { FormEvent, useState } from 'react';
+import AgenticAIPage from '@/AgenticAIPage';
 import {
   ArrowUpRight,
   BriefcaseBusiness,
@@ -85,6 +86,10 @@ function App() {
 
   const closeMenu = () => setMenuOpen(false);
 
+  if (window.location.pathname.replace(/\/+$/, '') === '/agentic-ai') {
+    return <AgenticAIPage />;
+  }
+
   return (
     <div className="site-shell">
       <div className="top-line" />
@@ -99,6 +104,7 @@ function App() {
         <nav className={menuOpen ? 'main-nav is-open' : 'main-nav'}>
           <a href="#about" onClick={closeMenu}>About</a>
           <a href="#work" onClick={closeMenu}>What I build</a>
+          <a href="/agentic-ai" onClick={closeMenu}>Agentic AI</a>
           <a href="#experience" onClick={closeMenu}>Experience</a>
           <a href="#contact" onClick={closeMenu} className="nav-cta">Start a conversation <ArrowUpRight size={15} /></a>
         </nav>
