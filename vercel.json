@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/agentic-ai", "destination": "/index.html" },
+    { "source": "/agentic-ai/", "destination": "/index.html" }
+  ]
+}
